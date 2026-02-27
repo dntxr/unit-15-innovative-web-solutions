@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Innovate Web Solutions — Apply</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1>Innovate Web Solutions</h1>
+    <p>Your first step into tech — designed for young people.</p>
+  </div>
+</header>
+
+<nav>
+  <div class="container">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="opportunities.html">Jobs</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="apply.html" class="active">Apply</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>Apply Now</h1>
+    <p>Take the first step into your tech career.</p>
+  </div>
+</div>
+
+<div class="container">
+  <form action="https://formspree.io/f/mwvpgynw" method="POST" id="applyForm" class="card form-card">
+    <h2>Application Form</h2>
+    <label>Full Name<input type="text" name="name" required></label>
+    <label>Email<input type="email" name="email" required></label>
+    <label>Age<input type="number" name="age" min="16" max="30"></label>
+    <label>Position
+      <select name="position">
+        <option>Junior Developer</option>
+        <option>Digital Support</option>
+        <option>Apprentice Designer</option>
+      </select>
+    </label>
+    <label>Message<textarea name="message" rows="4" placeholder="Tell us about yourself..."></textarea></label>
+    <button type="submit" class="btn">Submit Application</button>
+  </form>
+  
+  <div id="successMessage" class="card hidden">
+    <p>✔ Application submitted successfully — thank you!</p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 Innovate Web Solutions</p>
+  <a href="#" class="back-to-top">↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
